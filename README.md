@@ -1,16 +1,27 @@
-# welcome_screen
+# Welcome Screen Flutter App
 
-A new Flutter project.
+A simple Flutter application demonstrating:
+- Basic UI layout
+- State management using StatefulWidget
+- ThemeData and reusable TextStyles
+- Clean project structure
 
-## Getting Started
+## Features
+- Welcome screen with toggle switch
+- Subtitle text updates based on switch state
+- Start button with validation
+- Clean and readable UI
 
-This project is a starting point for a Flutter application.
+## Tech Stack
+- Flutter
+- Dart
 
-A few resources to get you started if this is your first Flutter project:
+## How to Run
+```bash
+flutter pub get
+flutter run
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+lib/
+ ├── main.dart            → App entry point
+ ├── welcome_screen.dart    → Welcome screen UI + state
+ └── dashboard_screen.dart  → Dashboard screen
